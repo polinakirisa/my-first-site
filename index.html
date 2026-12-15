@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REEL TO REAL — Портал в эпоху аналогового звука</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header" data-component="header">
+        <div class="header__container">
+            <a href="#" class="header__logo" aria-label="REEL TO REAL — на главную">REEL TO REAL</a>
+            <nav class="header__nav" id="main-menu" data-menu aria-label="Главная навигация">
+                <ul class="nav-list">
+                    <li><a href="#catalog" class="nav-list__link">КАТАЛОГ</a></li>
+                    <li><a href="#collections" class="nav-list__link">КОЛЛЕКЦИИ</a></li>
+                    <li><a href="#about" class="nav-list__link">О НАС</a></li>
+                    <li><a href="#vinyl" class="nav-list__link">ВИНИЛ</a></li>
+                    <li><a href="#equipment" class="nav-list__link">АППАРАТУРА</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="header__login" type="button" data-modal-open>ВОЙТИ</button>
+                <a href="tel:88004567890" class="header__phone">8-800-456-78-90</a>
+                <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" data-component="hero">
+            <div class="hero__image" role="img" aria-label="Винтажный бумбокс"></div>
+            <div class="hero__content">
+                <h1 class="hero__title">ЗВУК, КОТОРЫЙ<br>МОЖНО ПОТРОГАТЬ</h1>
+                <p class="hero__description">
+                    Reel to Real — портал в эпоху аналогового звука.
+                    Редкие виниловые пластинки и отреставрированная аппаратура
+                    для тех, кто ценит живой звук.
+                </p>
+                <a href="#catalog" class="btn btn--primary hero__cta">ИССЛЕДОВАТЬ КОЛЛЕКЦИЮ</a>
+            </div>
+        </section>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__track">
+                <span class="marquee__item">РЕСТАВРАЦИЯ</span>
+                <span class="marquee__item">ДОСТАВКА ПО МИРУ</span>
+                <span class="marquee__item">ВИНИЛ</span>
+                <span class="marquee__item">КАССЕТЫ</span>
+                <span class="marquee__item">АППАРАТУРА</span>
+                <span class="marquee__item">РЕСТАВРАЦИЯ</span>
+                <span class="marquee__item">ДОСТАВКА ПО МИРУ</span>
+                <span class="marquee__item">ВИНИЛ</span>
+                <span class="marquee__item">КАССЕТЫ</span>
+                <span class="marquee__item">АППАРАТУРА</span>
+                <span class="marquee__item">РЕСТАВРАЦИЯ</span>
+                <span class="marquee__item">ДОСТАВКА ПО МИРУ</span>
+                <span class="marquee__item">ВИНИЛ</span>
+                <span class="marquee__item">КАССЕТЫ</span>
+                <span class="marquee__item">АППАРАТУРА</span>
+            </div>
+        </div>
+
+        <section class="categories" id="catalog" data-component="categories">
+            <div class="categories__container">
+                <article class="category-card" data-category="vinyl">
+                    <div class="category-card__image" style="background-image: url('images/turntable.jpg')" role="img" aria-label="Пластинки"></div>
+                    <h2 class="category-card__title">ПЛАСТИНКИ</h2>
+                    <p class="category-card__count">132 товара</p>
+                </article>
+                <article class="category-card" data-category="cassettes">
+                    <div class="category-card__image" style="background-image: url('images/cassette-icon.png')" role="img" aria-label="Кассеты"></div>
+                    <h2 class="category-card__title">КАССЕТЫ</h2>
+                    <p class="category-card__count">56 товаров</p>
+                </article>
+                <article class="category-card" data-category="players">
+                    <div class="category-card__image" style="background-image: url('images/player-icon.png')" role="img" aria-label="Проигрыватели"></div>
+                    <h2 class="category-card__title">ПРОИГРЫВАТЕЛИ</h2>
+                    <p class="category-card__count">11 товаров</p>
+                </article>
+                <article class="category-card" data-category="accessories">
+                    <div class="category-card__image" style="background-image: url('images/headphones-icon.png')" role="img" aria-label="Аксессуары"></div>
+                    <h2 class="category-card__title">АКСЕССУАРЫ</h2>
+                    <p class="category-card__count">235 товаров</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="products" data-component="products">
+            <div class="products__container">
+
+                <div class="products__tabs" role="tablist" aria-label="Категории товаров" data-tabs>
+                    <button class="products__tab is-active" type="button" role="tab" aria-selected="true" data-tab="hits">
+                        ХИТЫ ПРОДАЖ <span class="products__tab-count">252</span>
+                    </button>
+                    <button class="products__tab" type="button" role="tab" aria-selected="false" data-tab="new">
+                        НОВИНКИ <span class="products__tab-count">252</span>
+                    </button>
+                    <button class="products__tab" type="button" role="tab" aria-selected="false" data-tab="sale">
+                        РАСПРОДАЖА <span class="products__tab-count">252</span>
+                    </button>
+                    <a href="#catalog" class="products__tab products__tab--link">СМОТРЕТЬ ВСЕ ТОВАРЫ</a>
+                </div>
+
+                <div class="carousel" data-carousel>
+                    <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Предыдущие товары" data-slider-prev>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+
+                    <div class="carousel__viewport">
+                        <div class="carousel__track" data-carousel-track>
+
+                            <div class="carousel__slide" data-slide-group="hits">
+                                <article class="product-card" data-product="1">
+                                    <span class="product-card__badge">Хит продаж</span>
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Audio-Technica AT-LPW40WN"></div>
+                                    <p class="product-card__brand">AUDIO-TECHNICA</p>
+                                    <h3 class="product-card__name">AT-LPW40WN</h3>
+                                    <p class="product-card__price">110 000 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="2">
+                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Wiim Amp Pro Space Grey"></div>
+                                    <p class="product-card__brand">WIIM</p>
+                                    <h3 class="product-card__name">Amp Pro Space Grey</h3>
+                                    <p class="product-card__price">49 970 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="3">
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Shure SM7E"></div>
+                                    <p class="product-card__brand">SHURE</p>
+                                    <h3 class="product-card__name">SM7E</h3>
+                                    <p class="product-card__price">46 490 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="4">
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Headmade Pro 2RCA"></div>
+                                    <p class="product-card__brand">HEADMADE</p>
+                                    <h3 class="product-card__name">Pro 2RCA - 3.5mm Black 1m</h3>
+                                    <p class="product-card__price">2 630 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                            </div>
+
+                            <div class="carousel__slide" data-slide-group="new" hidden>
+                                <article class="product-card" data-product="5">
+                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Новинка 1"></div>
+                                    <p class="product-card__brand">AUDIO-TECHNICA</p>
+                                    <h3 class="product-card__name">AT-LP120XBT</h3>
+                                    <p class="product-card__price">75 000 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="6">
+                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Новинка 2"></div>
+                                    <p class="product-card__brand">WIIM</p>
+                                    <h3 class="product-card__name">Ultra Stream</h3>
+                                    <p class="product-card__price">32 500 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="7">
+                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Новинка 3"></div>
+                                    <p class="product-card__brand">SHURE</p>
+                                    <h3 class="product-card__name">MV7+</h3>
+                                    <p class="product-card__price">18 900 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="8">
+                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Новинка 4"></div>
+                                    <p class="product-card__brand">HEADMADE</p>
+                                    <h3 class="product-card__name">XLR Cable 2m</h3>
+                                    <p class="product-card__price">5 400 ₽</p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                            </div>
+
+                            <div class="carousel__slide" data-slide-group="sale" hidden>
+                                <article class="product-card" data-product="9">
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Распродажа 1"></div>
+                                    <p class="product-card__brand">AUDIO-TECHNICA</p>
+                                    <h3 class="product-card__name">AT-LP60X</h3>
+                                    <p class="product-card__price">
+                                        <span class="product-card__price-old">40 000 ₽</span>
+                                        29 900 ₽
+                                    </p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="10">
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Распродажа 2"></div>
+                                    <p class="product-card__brand">WIIM</p>
+                                    <h3 class="product-card__name">Mini</h3>
+                                    <p class="product-card__price">
+                                        <span class="product-card__price-old">22 000 ₽</span>
+                                        14 500 ₽
+                                    </p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="11">
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Распродажа 3"></div>
+                                    <p class="product-card__brand">SHURE</p>
+                                    <h3 class="product-card__name">MVi</h3>
+                                    <p class="product-card__price">
+                                        <span class="product-card__price-old">9 800 ₽</span>
+                                        6 200 ₽
+                                    </p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                                <article class="product-card" data-product="12">
+                                    <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
+                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Распродажа 4"></div>
+                                    <p class="product-card__brand">HEADMADE</p>
+                                    <h3 class="product-card__name">RCA Cable 1m</h3>
+                                    <p class="product-card__price">
+                                        <span class="product-card__price-old">3 500 ₽</span>
+                                        1 990 ₽
+                                    </p>
+                                    <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
+                                </article>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Следующие товары" data-slider-next>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+
+                <div class="carousel__footer">
+                    <div class="carousel__dots" data-carousel-dots>
+                        <button class="carousel__dot is-active" type="button" aria-label="Слайд 1"></button>
+                        <button class="carousel__dot" type="button" aria-label="Слайд 2"></button>
+                        <button class="carousel__dot" type="button" aria-label="Слайд 3"></button>
+                    </div>
+                    <span class="carousel__counter" data-slider-counter>1 / 3</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="faq" data-component="faq">
+            <div class="faq__container">
+                <h2 class="faq__title">Часто задаваемые вопросы</h2>
+                <div class="faq__list" data-accordion>
+
+                    <div class="faq-item" data-faq="1">
+                        <button class="faq-item__trigger" type="button" aria-expanded="false" aria-controls="faq-answer-1" data-accordion-button>
+                            <span class="faq-item__question">Как оформить заказ на доставку виниловой пластинки в другой город?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-answer-1" hidden data-accordion-content>
+                            <p>Оформите заказ через корзину, выберите город доставки и способ оплаты. Мы отправим пластинку в надёжной упаковке в течение 2 рабочих дней.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-faq="2">
+                        <button class="faq-item__trigger" type="button" aria-expanded="false" aria-controls="faq-answer-2" data-accordion-button>
+                            <span class="faq-item__question">Какие гарантии предоставляются на отреставрированную аппаратуру?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-answer-2" hidden data-accordion-content>
+                            <p>На всю отреставрированную аппаратуру действует гарантия 12 месяцев с момента покупки. В случае неисправности мы бесплатно отремонтируем или заменим устройство.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-faq="3">
+                        <button class="faq-item__trigger" type="button" aria-expanded="false" aria-controls="faq-answer-3" data-accordion-button>
+                            <span class="faq-item__question">Можно ли вернуть товар, если он не подошёл по качеству звука?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-answer-3" hidden data-accordion-content>
+                            <p>Да, вы можете вернуть товар в течение 14 дней с момента получения, если он не был в использовании и сохранён товарный вид.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" data-component="newsletter">
+            <div class="newsletter__container">
+                <h2 class="newsletter__title">ПОДПИСКА НА РАССЫЛКУ</h2>
+                <p class="newsletter__description">
+                    Мы будем присылать вам обзоры аппаратуры,<br>
+                    промокоды и интересные новости
+                </p>
+                <form class="newsletter__form" data-form novalidate>
+                    <label for="newsletter-email" class="visually-hidden">Ваш E-mail</label>
+                    <input
+                        type="email"
+                        id="newsletter-email"
+                        name="email"
+                        class="newsletter__input"
+                        placeholder="Ваш E-mail"
+                        autocomplete="email"
+                        required
+                        aria-label="Ваш E-mail"
+                    >
+                    <button type="submit" class="btn btn--primary">ПОДПИСАТЬСЯ</button>
+                    <label class="newsletter__checkbox">
+                        <input type="checkbox" name="agreement">
+                        <span>Я согласен на обработку персональных данных</span>
+                    </label>
+                </form>
+                <p class="newsletter__message" data-form-message role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" data-component="footer">
+        <div class="footer__container">
+            <div class="footer__column">
+                <a href="#" class="footer__logo" aria-label="REEL TO REAL — на главную">REEL TO REAL</a>
+                <ul class="footer__list">
+                    <li><a href="#vinyl">ВИНИЛ</a></li>
+                    <li><a href="#cassettes">КАССЕТЫ</a></li>
+                    <li><a href="#equipment">АППАРАТУРА</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__heading">КЛИЕНТАМ</h3>
+                <ul class="footer__list">
+                    <li><a href="#delivery">ДОСТАВКА</a></li>
+                    <li><a href="#returns">ВОЗВРАТ</a></li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__heading">КОНТАКТЫ</h3>
+                <address class="footer__contacts">
+                    <p>Email: <a href="mailto:hi@reeltoreal.ru">hi@reeltoreal.ru</a></p>
+                    <p>Телефон: <a href="tel:+71234567890">+7 123 456-78-90</a></p>
+                    <p>Адрес: СПб, Невский пр-т, 59</p>
+                </address>
+            </div>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО -->
+    <dialog class="modal" data-modal aria-labelledby="modal-title">
+        <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+        <h2 class="modal__title" id="modal-title">Вход в аккаунт</h2>
+        <p class="modal__text">Введите e-mail и пароль, чтобы войти в личный кабинет REEL TO REAL.</p>
+        <form class="modal__form" data-modal-form>
+            <label class="modal__field">
+                <span>E-mail</span>
+                <input type="email" name="login-email" autocomplete="email" required>
+            </label>
+            <label class="modal__field">
+                <span>Пароль</span>
+                <input type="password" name="login-password" autocomplete="current-password" required>
+            </label>
+            <button type="submit" class="btn btn--primary modal__submit">ВОЙТИ</button>
+        </form>
+    </dialog>
+
+    <!-- КУКИ-УВЕДОМЛЕНИЕ -->
+    <div class="cookie-banner" data-cookie aria-live="polite">
+        <p class="cookie-banner__text">
+            Мы используем файлы cookie, чтобы сайт работал корректно.
+            Продолжая просмотр, вы соглашаетесь с их использованием.
+        </p>
+        <div class="cookie-banner__actions">
+            <button class="btn btn--primary cookie-banner__btn" type="button" data-cookie-accept>ПРИНЯТЬ</button>
+            <button class="cookie-banner__btn cookie-banner__btn--decline" type="button" data-cookie-decline>ОТКЛОНИТЬ</button>
+        </div>
+    </div>
+
+</body>
+</html>
