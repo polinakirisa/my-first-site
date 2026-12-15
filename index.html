@@ -113,13 +113,14 @@
                 </div>
 
                 <div class="carousel" data-carousel>
-                    <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Предыдущие товары" data-slider-prev>
+                    <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Предыдущий товар" data-slider-prev>
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
                     </button>
 
                     <div class="carousel__viewport">
                         <div class="carousel__track" data-carousel-track>
 
+                            <!-- ХИТЫ ПРОДАЖ -->
                             <div class="carousel__slide" data-slide-group="hits">
                                 <article class="product-card" data-product="1">
                                     <span class="product-card__badge">Хит продаж</span>
@@ -157,88 +158,78 @@
                                 </article>
                             </div>
 
+                            <!-- НОВИНКИ (те же 4 картинки) -->
                             <div class="carousel__slide" data-slide-group="new" hidden>
                                 <article class="product-card" data-product="5">
-                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
+                                    <span class="product-card__badge">Хит продаж</span>
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Новинка 1"></div>
+                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Audio-Technica AT-LPW40WN"></div>
                                     <p class="product-card__brand">AUDIO-TECHNICA</p>
-                                    <h3 class="product-card__name">AT-LP120XBT</h3>
-                                    <p class="product-card__price">75 000 ₽</p>
+                                    <h3 class="product-card__name">AT-LPW40WN</h3>
+                                    <p class="product-card__price">110 000 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                                 <article class="product-card" data-product="6">
                                     <span class="product-card__badge product-card__badge--new">Новинка</span>
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Новинка 2"></div>
+                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Wiim Amp Pro Space Grey"></div>
                                     <p class="product-card__brand">WIIM</p>
-                                    <h3 class="product-card__name">Ultra Stream</h3>
-                                    <p class="product-card__price">32 500 ₽</p>
+                                    <h3 class="product-card__name">Amp Pro Space Grey</h3>
+                                    <p class="product-card__price">49 970 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                                 <article class="product-card" data-product="7">
-                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Новинка 3"></div>
+                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Shure SM7E"></div>
                                     <p class="product-card__brand">SHURE</p>
-                                    <h3 class="product-card__name">MV7+</h3>
-                                    <p class="product-card__price">18 900 ₽</p>
+                                    <h3 class="product-card__name">SM7E</h3>
+                                    <p class="product-card__price">46 490 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                                 <article class="product-card" data-product="8">
-                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Новинка 4"></div>
+                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Headmade Pro 2RCA"></div>
                                     <p class="product-card__brand">HEADMADE</p>
-                                    <h3 class="product-card__name">XLR Cable 2m</h3>
-                                    <p class="product-card__price">5 400 ₽</p>
+                                    <h3 class="product-card__name">Pro 2RCA - 3.5mm Black 1m</h3>
+                                    <p class="product-card__price">2 630 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                             </div>
 
+                            <!-- РАСПРОДАЖА (те же 4 картинки) -->
                             <div class="carousel__slide" data-slide-group="sale" hidden>
                                 <article class="product-card" data-product="9">
+                                    <span class="product-card__badge">Хит продаж</span>
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Распродажа 1"></div>
+                                    <div class="product-card__image" style="background-image: url('images/audio-technica.jpg')" role="img" aria-label="Audio-Technica AT-LPW40WN"></div>
                                     <p class="product-card__brand">AUDIO-TECHNICA</p>
-                                    <h3 class="product-card__name">AT-LP60X</h3>
-                                    <p class="product-card__price">
-                                        <span class="product-card__price-old">40 000 ₽</span>
-                                        29 900 ₽
-                                    </p>
+                                    <h3 class="product-card__name">AT-LPW40WN</h3>
+                                    <p class="product-card__price">110 000 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                                 <article class="product-card" data-product="10">
+                                    <span class="product-card__badge product-card__badge--new">Новинка</span>
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Распродажа 2"></div>
+                                    <div class="product-card__image" style="background-image: url('images/wiim.jpg')" role="img" aria-label="Wiim Amp Pro Space Grey"></div>
                                     <p class="product-card__brand">WIIM</p>
-                                    <h3 class="product-card__name">Mini</h3>
-                                    <p class="product-card__price">
-                                        <span class="product-card__price-old">22 000 ₽</span>
-                                        14 500 ₽
-                                    </p>
+                                    <h3 class="product-card__name">Amp Pro Space Grey</h3>
+                                    <p class="product-card__price">49 970 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                                 <article class="product-card" data-product="11">
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Распродажа 3"></div>
+                                    <div class="product-card__image" style="background-image: url('images/shure.jpg')" role="img" aria-label="Shure SM7E"></div>
                                     <p class="product-card__brand">SHURE</p>
-                                    <h3 class="product-card__name">MVi</h3>
-                                    <p class="product-card__price">
-                                        <span class="product-card__price-old">9 800 ₽</span>
-                                        6 200 ₽
-                                    </p>
+                                    <h3 class="product-card__name">SM7E</h3>
+                                    <p class="product-card__price">46 490 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                                 <article class="product-card" data-product="12">
                                     <button class="product-card__wishlist" type="button" aria-label="В избранное">♡</button>
-                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Распродажа 4"></div>
+                                    <div class="product-card__image" style="background-image: url('images/headmade.jpg')" role="img" aria-label="Headmade Pro 2RCA"></div>
                                     <p class="product-card__brand">HEADMADE</p>
-                                    <h3 class="product-card__name">RCA Cable 1m</h3>
-                                    <p class="product-card__price">
-                                        <span class="product-card__price-old">3 500 ₽</span>
-                                        1 990 ₽
-                                    </p>
+                                    <h3 class="product-card__name">Pro 2RCA - 3.5mm Black 1m</h3>
+                                    <p class="product-card__price">2 630 ₽</p>
                                     <button class="product-card__btn" type="button" data-action="add-to-cart">В КОРЗИНУ</button>
                                 </article>
                             </div>
@@ -246,18 +237,14 @@
                         </div>
                     </div>
 
-                    <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Следующие товары" data-slider-next>
+                    <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Следующий товар" data-slider-next>
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
                     </button>
                 </div>
 
                 <div class="carousel__footer">
-                    <div class="carousel__dots" data-carousel-dots>
-                        <button class="carousel__dot is-active" type="button" aria-label="Слайд 1"></button>
-                        <button class="carousel__dot" type="button" aria-label="Слайд 2"></button>
-                        <button class="carousel__dot" type="button" aria-label="Слайд 3"></button>
-                    </div>
-                    <span class="carousel__counter" data-slider-counter>1 / 3</span>
+                    <div class="carousel__dots" data-carousel-dots></div>
+                    <span class="carousel__counter" data-slider-counter>1 / 4</span>
                 </div>
 
             </div>
