@@ -30,12 +30,10 @@ function initMenu() {
         button.setAttribute('aria-expanded', String(isOpen));
     });
 
-    // Клик по ссылке закрывает мобильное меню
     menu.querySelectorAll('a').forEach((link) => {
         link.addEventListener('click', closeMenu);
     });
 
-    // При переходе на desktop сбрасываем мобильное состояние
     window.addEventListener('resize', () => {
         if (window.innerWidth > 768) closeMenu();
     });
@@ -67,11 +65,10 @@ function initTabs(onTabChange) {
     });
 }
 
-/* ===== 3. АККОРДЕОН (одновременно открыт только один) ===== */
+/* ===== 3. АККОРДЕОН (один открыт, + меняется на −) ===== */
 function initAccordion() {
     let containers = document.querySelectorAll('[data-accordion]');
 
-    // Фолбэк для старого HTML без data-accordion
     if (!containers.length) {
         const list = document.querySelector('.faq__list');
         if (list) containers = [list];
@@ -89,7 +86,7 @@ function initAccordion() {
             trigger.addEventListener('click', () => {
                 const willOpen = trigger.getAttribute('aria-expanded') !== 'true';
 
-                // Сначала закрываем все пункты
+                // Закрываем все пункты
                 items.forEach((other) => {
                     const otherTrigger = other.querySelector('.faq-item__trigger');
                     const otherAnswer = other.querySelector('.faq-item__answer');
@@ -100,7 +97,7 @@ function initAccordion() {
                     other.classList.remove('is-open');
                 });
 
-                // Затем открываем нажатый, если он был закрыт
+                // Открываем нажатый, если он был закрыт
                 if (willOpen) {
                     trigger.setAttribute('aria-expanded', 'true');
                     answer.hidden = false;
@@ -149,7 +146,6 @@ function initSlider() {
 
     function show(i) {
         if (!cards.length) return;
-        // Циклический переход: после последней — первая, перед первой — последняя
         index = (i + cards.length) % cards.length;
         const step = cards[0].offsetWidth + GAP;
         track.style.transform = 'translateX(-' + (index * step) + 'px)';
@@ -173,49 +169,10 @@ function initSlider() {
 
     refresh();
 
-    // Возвращаем функцию сброса — её вызовет initTabs при смене таба
     return refresh;
 }
 
-/* ===== 5. МОДАЛЬНОЕ ОКНО ===== */
-function initModal() {
-    const modal = document.querySelector('[data-modal]');
-    const openButtons = document.querySelectorAll('[data-modal-open]');
-    const closeButton = document.querySelector('[data-modal-close]');
-    if (!modal || !closeButton || !openButtons.length) return;
-
-    let lastFocusedElement = null;
-
-    openButtons.forEach((button) => {
-        button.addEventListener('click', () => {
-            lastFocusedElement = button;
-            modal.showModal();
-        });
-    });
-
-    const closeModal = () => {
-        modal.close();
-        if (lastFocusedElement) lastFocusedElement.focus();
-    };
-
-    closeButton.addEventListener('click', closeModal);
-
-    // Клик по затемнению (по самому dialog вне содержимого)
-    modal.addEventListener('click', (event) => {
-        if (event.target === modal) closeModal();
-    });
-
-    // Отправка формы внутри модалки — просто закрываем
-    const modalForm = modal.querySelector('form');
-    if (modalForm) {
-        modalForm.addEventListener('submit', (event) => {
-            event.preventDefault();
-            closeModal();
-        });
-    }
-}
-
-/* ===== 6. КУКИ-УВЕДОМЛЕНИЕ ===== */
+/* ===== 5. КУКИ-УВЕДОМЛЕНИЕ ===== */
 function initCookies() {
     const banner = document.querySelector('[data-cookie]');
     if (!banner) return;
@@ -228,7 +185,7 @@ function initCookies() {
     if (decline) decline.addEventListener('click', hide);
 }
 
-/* ===== 7. ФОРМА С ВАЛИДАЦИЕЙ ===== */
+/* ===== 6. ФОРМА С ВАЛИДАЦИЕЙ ===== */
 function initForm() {
     const form = document.querySelector('[data-form]') ||
                  document.querySelector('[data-form="subscribe"]');
@@ -270,7 +227,7 @@ function initForm() {
     });
 }
 
-/* ===== 8. Кнопки без действия ===== */
+/* ===== 7. Кнопки без действия ===== */
 function initDummyButtons() {
     document.querySelectorAll('[data-action="add-to-cart"], .product-card__wishlist')
         .forEach((btn) => {
@@ -278,7 +235,7 @@ function initDummyButtons() {
         });
 }
 
-/* ===== 9. Подсветка активного пункта меню при скролле ===== */
+/* ===== 8. Подсветка активного пункта меню при скролле ===== */
 function initScrollSpy() {
     const sections = document.querySelectorAll('section[id]');
     if (!sections.length) return;
@@ -305,7 +262,6 @@ document.addEventListener('DOMContentLoaded', function () {
     initDiagnostics();
     initMenu();
     initAccordion();
-    initModal();
     initCookies();
     initForm();
     initDummyButtons();

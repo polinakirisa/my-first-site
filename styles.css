@@ -203,6 +203,21 @@ ul {
     color: var(--color-accent);
 }
 
+.header__login {
+    font-family: var(--font-main);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-text);
+    padding: 8px 0;
+}
+
+.header__login:hover,
+.header__login:focus-visible {
+    color: var(--color-accent);
+}
+
 .header__phone {
     font-family: var(--font-main);
     font-size: var(--font-size-sm);
@@ -561,7 +576,6 @@ ul {
     align-items: center;
 }
 
-/* Второй бейдж сдвигается вниз на фиксированную высоту первого */
 .product-card__badge + .product-card__badge {
     top: 46px;
 }
@@ -754,13 +768,35 @@ ul {
 
 .newsletter__form {
     display: flex;
+    flex-direction: column;
     gap: var(--spacing-sm);
     max-width: 500px;
     margin: 0 auto;
 }
 
+.newsletter__row {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.newsletter__checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    cursor: pointer;
+    justify-content: center;
+}
+
+.newsletter__checkbox input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
 .newsletter__input {
-    flex: 1;
     padding: 14px 16px;
     font-size: var(--font-size-md);
     background-color: var(--color-surface);
@@ -785,6 +821,18 @@ ul {
     font-size: var(--font-size-sm);
     color: var(--color-accent);
     min-height: 20px;
+}
+
+.newsletter__message:empty {
+    display: none;
+}
+
+.newsletter__message.is-error {
+    color: #ff6b6b;
+}
+
+.newsletter__message.is-success {
+    color: var(--color-accent);
 }
 
 /* ===== Footer ===== */
@@ -851,6 +899,65 @@ ul {
 .footer__contacts a:hover,
 .footer__contacts a:focus-visible {
     color: var(--color-accent);
+}
+
+/* ===== Куки-баннер ===== */
+.cookie-banner {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    z-index: 200;
+    width: min(640px, calc(100% - 32px));
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.cookie-banner[hidden] {
+    display: none !important;
+}
+
+.cookie-banner__text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.cookie-banner__actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-shrink: 0;
+}
+
+.cookie-banner__btn {
+    padding: 10px 20px;
+    font-size: var(--font-size-sm);
+}
+
+.cookie-banner__btn--decline {
+    background: transparent;
+    color: var(--color-text-muted);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-main);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.cookie-banner__btn--decline:hover,
+.cookie-banner__btn--decline:focus-visible {
+    color: var(--color-text);
+    border-color: var(--color-text);
 }
 
 /* ===== Адаптив ===== */
@@ -933,10 +1040,6 @@ ul {
         gap: var(--spacing-md);
     }
 
-    .newsletter__form {
-        flex-direction: column;
-    }
-
     .products__tabs {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -947,6 +1050,17 @@ ul {
 
     .product-card {
         flex: 0 0 78%;
+    }
+
+    .cookie-banner {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        bottom: 16px;
+    }
+
+    .cookie-banner__actions {
+        justify-content: center;
     }
 }
 
