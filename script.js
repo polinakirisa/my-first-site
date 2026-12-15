@@ -257,11 +257,50 @@ function initScrollSpy() {
     updateActiveLink();
 }
 
+/* ===== 5. МОДАЛЬНОЕ ОКНО ===== */
+function initModal() {
+    const modal = document.querySelector('[data-modal]');
+    const openButtons = document.querySelectorAll('[data-modal-open]');
+    const closeButton = document.querySelector('[data-modal-close]');
+    if (!modal || !closeButton || !openButtons.length) return;
+
+    let lastFocusedElement = null;
+
+    openButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            lastFocusedElement = button;
+            modal.showModal();
+        });
+    });
+
+    const closeModal = () => {
+        modal.close();
+        if (lastFocusedElement) lastFocusedElement.focus();
+    };
+
+    closeButton.addEventListener('click', closeModal);
+
+    // Клик по затемнению (по самому dialog вне содержимого)
+    modal.addEventListener('click', (event) => {
+        if (event.target === modal) closeModal();
+    });
+
+    // Отправка формы внутри модалки — просто закрываем
+    const modalForm = modal.querySelector('[data-modal-form]');
+    if (modalForm) {
+        modalForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            closeModal();
+        });
+    }
+}
+
 /* ===== Запуск всех компонентов ===== */
 document.addEventListener('DOMContentLoaded', function () {
     initDiagnostics();
     initMenu();
     initAccordion();
+    initModal();
     initCookies();
     initForm();
     initDummyButtons();

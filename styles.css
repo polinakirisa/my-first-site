@@ -1092,7 +1092,178 @@ ul {
         flex: 0 0 85%;
     }
 }
+/* ===== Header actions ===== */
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
 
+.header__login {
+    font-family: var(--font-main);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text);
+    padding: 10px 22px;
+    background: transparent;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.header__login:hover,
+.header__login:focus-visible {
+    background-color: var(--color-text);
+    color: var(--color-bg);
+    border-color: var(--color-text);
+}
+
+/* ===== Модальное окно ===== */
+.modal {
+    width: min(480px, calc(100% - 32px));
+    padding: 48px 40px 40px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    margin: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.modal::backdrop {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+}
+
+.modal__close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    font-size: 32px;
+    line-height: 1;
+    color: var(--color-text-muted);
+    padding: 4px 10px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.modal__close:hover,
+.modal__close:focus-visible {
+    color: var(--color-accent);
+}
+
+.modal__title {
+    font-family: var(--font-main);
+    font-size: 28px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.modal__text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    margin-bottom: 32px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.modal__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    font-family: var(--font-main);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.modal__field input {
+    padding: 14px 16px;
+    font-size: var(--font-size-md);
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    color: var(--color-text);
+    letter-spacing: 0;
+    text-transform: none;
+    transition: border-color var(--transition-fast);
+}
+
+.modal__field input::placeholder {
+    color: var(--color-text-muted);
+    opacity: 0.6;
+}
+
+.modal__field input:focus-visible {
+    outline: none;
+    border-color: var(--color-accent);
+}
+
+.modal__submit {
+    width: 100%;
+    padding: 16px;
+    font-family: var(--font-main);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background-color: #2a5fd9;
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color var(--transition-fast);
+}
+
+.modal__submit:hover,
+.modal__submit:focus-visible {
+    background-color: #1a4abf;
+}
+
+.modal__hint {
+    margin-top: 24px;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+.modal__hint a {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.modal__hint a:hover,
+.modal__hint a:focus-visible {
+    color: var(--color-text);
+}
+
+/* ===== Адаптив модалки ===== */
+@media (max-width: 768px) {
+    .modal {
+        padding: 40px 24px 32px;
+    }
+
+    .modal__title {
+        font-size: 24px;
+    }
+}
 /* ===== Focus-visible ===== */
 :focus-visible {
     outline: 2px solid var(--color-accent);

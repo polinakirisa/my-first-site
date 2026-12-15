@@ -24,8 +24,10 @@
                     <li><a href="#equipment" class="nav-list__link">АППАРАТУРА</a></li>
                 </ul>
             </nav>
-            <a href="#" class="header__login">ВОЙТИ</a>
-            <a href="tel:88004567890" class="header__phone">8-800-456-78-90</a>
+            <div class="header__actions">
+                <button class="header__login" type="button" data-modal-open>ВОЙТИ</button>
+                <a href="tel:88004567890" class="header__phone">8-800-456-78-90</a>
+            </div>
             <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>
                 <span></span>
                 <span></span>
@@ -343,6 +345,25 @@
             </div>
         </div>
     </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО ВХОДА -->
+    <dialog class="modal" data-modal aria-labelledby="modal-title">
+        <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+        <h2 class="modal__title" id="modal-title">ВХОД В АККАУНТ</h2>
+        <p class="modal__text">Введите e-mail и пароль, чтобы войти в личный кабинет REEL TO REAL.</p>
+        <form class="modal__form" data-modal-form>
+            <label class="modal__field">
+                <span>E-mail</span>
+                <input type="email" name="login-email" autocomplete="email" required placeholder="example@mail.ru">
+            </label>
+            <label class="modal__field">
+                <span>Пароль</span>
+                <input type="password" name="login-password" autocomplete="current-password" required placeholder="Введите пароль">
+            </label>
+            <button type="submit" class="modal__submit">ВОЙТИ</button>
+        </form>
+        <p class="modal__hint">Нет аккаунта? <a href="#">Зарегистрироваться</a></p>
+    </dialog>
 
     <!-- КУКИ-УВЕДОМЛЕНИЕ -->
     <div class="cookie-banner" data-cookie aria-live="polite">
